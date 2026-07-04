@@ -1,0 +1,126 @@
+2026-07-03 23:19:35 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:19:38 INFO  com.qa.base.BaseTest - Driver started; Calculator launched.
+2026-07-03 23:19:38 INFO  com.qa.pages.CalculatorPage - Computing 7 + 3
+2026-07-03 23:19:41 INFO  com.qa.base.BaseTest - Addition result on screen: 10
+2026-07-03 23:19:41 INFO  com.qa.pages.CalculatorPage - Computing 10 - 4
+2026-07-03 23:19:45 INFO  com.qa.base.BaseTest - Subtraction result on screen: 6
+2026-07-03 23:19:45 INFO  com.qa.pages.CalculatorPage - Computing 5 * 6
+2026-07-03 23:19:48 INFO  com.qa.base.BaseTest - Multiplication result on screen: 30
+2026-07-03 23:19:48 INFO  com.qa.pages.CalculatorPage - Computing 20 / 4
+2026-07-03 23:19:52 INFO  com.qa.base.BaseTest - Division result on screen: 5
+2026-07-03 23:19:52 INFO  com.qa.base.BaseTest - Driver quit; session closed.
+2026-07-03 23:23:08 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:23:10 INFO  com.qa.base.BaseTest - Driver started; Calculator launched.
+2026-07-03 23:23:10 INFO  com.qa.pages.CalculatorPage - Computing 7 + 3
+2026-07-03 23:23:13 INFO  com.qa.base.BaseTest - Addition result on screen: 10
+2026-07-03 23:23:13 INFO  com.qa.pages.CalculatorPage - Computing 10 - 4
+2026-07-03 23:23:17 INFO  com.qa.base.BaseTest - Subtraction result on screen: 6
+2026-07-03 23:23:17 INFO  com.qa.pages.CalculatorPage - Computing 5 * 6
+2026-07-03 23:23:21 INFO  com.qa.base.BaseTest - Multiplication result on screen: 30
+2026-07-03 23:23:21 INFO  com.qa.pages.CalculatorPage - Computing 20 / 4
+2026-07-03 23:23:24 INFO  com.qa.base.BaseTest - Division result on screen: 5
+2026-07-03 23:23:25 INFO  com.qa.base.BaseTest - Driver quit; session closed.
+2026-07-03 23:23:46 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:23:47 INFO  com.qa.base.BaseTest - Driver started; Calculator launched.
+2026-07-03 23:23:48 INFO  com.qa.pages.CalculatorPage - Computing 7 + 3
+2026-07-03 23:23:51 INFO  com.qa.base.BaseTest - Addition result on screen: 10
+2026-07-03 23:23:51 INFO  com.qa.pages.CalculatorPage - Computing 10 - 4
+2026-07-03 23:23:55 INFO  com.qa.base.BaseTest - Subtraction result on screen: 6
+2026-07-03 23:23:55 INFO  com.qa.pages.CalculatorPage - Computing 5 * 6
+2026-07-03 23:23:59 INFO  com.qa.base.BaseTest - Multiplication result on screen: 30
+2026-07-03 23:23:59 INFO  com.qa.pages.CalculatorPage - Computing 20 / 4
+2026-07-03 23:24:03 INFO  com.qa.base.BaseTest - Division result on screen: 5
+2026-07-03 23:24:03 INFO  com.qa.base.BaseTest - Driver quit; session closed.
+2026-07-03 23:26:01 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:26:03 INFO  com.qa.base.BaseTest - Driver started; Calculator launched.
+2026-07-03 23:26:03 INFO  com.qa.pages.CalculatorPage - Computing 7 + 3
+2026-07-03 23:26:06 INFO  com.qa.base.BaseTest - Addition result on screen: 10
+2026-07-03 23:26:06 INFO  com.qa.pages.CalculatorPage - Computing 10 - 4
+2026-07-03 23:26:10 INFO  com.qa.base.BaseTest - Subtraction result on screen: 6
+2026-07-03 23:26:10 INFO  com.qa.pages.CalculatorPage - Computing 5 * 6
+2026-07-03 23:26:14 INFO  com.qa.base.BaseTest - Multiplication result on screen: 30
+2026-07-03 23:26:14 INFO  com.qa.pages.CalculatorPage - Computing 20 / 4
+2026-07-03 23:26:18 INFO  com.qa.base.BaseTest - Division result on screen: 5
+2026-07-03 23:26:18 INFO  com.qa.base.BaseTest - Driver quit; session closed.
+2026-07-03 23:26:53 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:26:55 INFO  com.qa.base.BaseTest - Driver started; Calculator launched.
+2026-07-03 23:26:55 INFO  com.qa.pages.CalculatorPage - Computing 7 + 3
+2026-07-03 23:26:58 INFO  com.qa.base.BaseTest - Addition result on screen: 10
+2026-07-03 23:26:58 INFO  com.qa.pages.CalculatorPage - Computing 10 - 4
+2026-07-03 23:27:02 INFO  com.qa.base.BaseTest - Subtraction result on screen: 6
+2026-07-03 23:27:02 INFO  com.qa.pages.CalculatorPage - Computing 5 * 6
+2026-07-03 23:27:06 INFO  com.qa.base.BaseTest - Multiplication result on screen: 30
+2026-07-03 23:27:06 INFO  com.qa.pages.CalculatorPage - Computing 20 / 4
+2026-07-03 23:27:10 INFO  com.qa.base.BaseTest - Division result on screen: 5
+2026-07-03 23:27:10 INFO  com.qa.base.BaseTest - Driver quit; session closed.
+2026-07-03 23:31:33 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:31:54 ERROR com.qa.base.BaseTest - Failed to start AndroidDriver. Is Appium running and the emulator booted?
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'Shivams-MacBook-Pro.local', ip: '2401:4900:1f29:1891:e587:4991:b6bd:1379%en0'
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5.1', java.version: '26.0.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:appActivity: com.darkempire78.opencalcul..., appium:appPackage: com.darkempire78.opencalcul..., appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, appium:newCommandTimeout: 120, appium:noReset: true, platformName: ANDROID}]}]
+Capabilities {appium:appActivity: com.darkempire78.opencalcul..., appium:appPackage: com.darkempire78.opencalcul..., appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, appium:newCommandTimeout: 120, appium:noReset: true, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114) ~[selenium-remote-driver-4.25.0.jar:?]
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75) ~[selenium-remote-driver-4.25.0.jar:?]
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61) ~[selenium-remote-driver-4.25.0.jar:?]
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176) ~[java-client-9.3.0.jar:?]
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237) ~[java-client-9.3.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545) ~[selenium-remote-driver-4.25.0.jar:?]
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:270) ~[java-client-9.3.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:174) ~[selenium-remote-driver-4.25.0.jar:?]
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:91) ~[java-client-9.3.0.jar:?]
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:103) ~[java-client-9.3.0.jar:?]
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:109) ~[java-client-9.3.0.jar:?]
+	at com.qa.base.BaseTest.setUp(BaseTest.java:38) [classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188) [testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.10.2.jar:7.10.2]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:739) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestRunner.run(TestRunner.java:614) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.10.2.jar:7.10.2]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.5.0.jar:3.5.0]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.5.0.jar:3.5.0]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.5.0.jar:3.5.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.5.0.jar:3.5.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.5.0.jar:3.5.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.5.0.jar:3.5.0]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.5.0.jar:3.5.0]
+2026-07-03 23:33:12 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:33:14 INFO  com.qa.base.BaseTest - Driver started; Calculator launched.
+2026-07-03 23:33:14 INFO  com.qa.pages.CalculatorPage - Computing 7 + 3
+2026-07-03 23:33:17 INFO  com.qa.base.BaseTest - Addition result on screen: 10
+2026-07-03 23:33:17 INFO  com.qa.pages.CalculatorPage - Computing 10 - 4
+2026-07-03 23:33:21 INFO  com.qa.base.BaseTest - Subtraction result on screen: 6
+2026-07-03 23:33:21 INFO  com.qa.pages.CalculatorPage - Computing 5 * 6
+2026-07-03 23:33:24 INFO  com.qa.base.BaseTest - Multiplication result on screen: 30
+2026-07-03 23:33:24 INFO  com.qa.pages.CalculatorPage - Computing 20 / 4
+2026-07-03 23:33:28 INFO  com.qa.base.BaseTest - Division result on screen: 5
+2026-07-03 23:33:29 INFO  com.qa.base.BaseTest - Driver quit; session closed.
+2026-07-03 23:37:08 INFO  com.qa.base.BaseTest - Configuring UiAutomator2 capabilities...
+2026-07-03 23:37:09 INFO  com.qa.base.BaseTest - Driver started; Calculator launched.
+2026-07-03 23:37:10 INFO  com.qa.pages.CalculatorPage - Computing 7 + 3
+2026-07-03 23:37:13 INFO  com.qa.base.BaseTest - Addition result on screen: 10
+2026-07-03 23:37:13 INFO  com.qa.pages.CalculatorPage - Computing 10 - 4
+2026-07-03 23:37:17 INFO  com.qa.base.BaseTest - Subtraction result on screen: 6
+2026-07-03 23:37:17 INFO  com.qa.pages.CalculatorPage - Computing 5 * 6
+2026-07-03 23:37:20 INFO  com.qa.base.BaseTest - Multiplication result on screen: 30
+2026-07-03 23:37:20 INFO  com.qa.pages.CalculatorPage - Computing 20 / 4
+2026-07-03 23:37:24 INFO  com.qa.base.BaseTest - Division result on screen: 5
+2026-07-03 23:37:24 INFO  com.qa.base.BaseTest - Driver quit; session closed.

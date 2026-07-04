@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Calculator Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.qa.reports.ExtentTestListener"/>
+    </listeners>
+    <test name="Arithmetic Operations">
+        <classes>
+            <class name="com.qa.tests.CalculatorTest"/>
+        </classes>
+    </test>
+</suite>

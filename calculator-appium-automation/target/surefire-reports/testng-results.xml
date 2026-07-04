@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-03T23:37:08 IST" name="Calculator Automation Suite" finished-at="2026-07-03T23:37:24 IST" duration-ms="16473">
+    <groups>
+    </groups>
+    <test started-at="2026-07-03T23:37:08 IST" name="Arithmetic Operations" finished-at="2026-07-03T23:37:24 IST" duration-ms="16473">
+      <class name="com.qa.tests.CalculatorTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.CalculatorTest@2f62ea70]" started-at="2026-07-03T23:37:08 IST" name="setUp" finished-at="2026-07-03T23:37:09 IST" duration-ms="1701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:com.qa.tests.CalculatorTest@2f62ea70]" started-at="2026-07-03T23:37:09 IST" name="initPage" finished-at="2026-07-03T23:37:10 IST" depends-on-methods="com.qa.base.BaseTest.setUp" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="testAddition()[pri:1, instance:com.qa.tests.CalculatorTest@2f62ea70]" started-at="2026-07-03T23:37:10 IST" name="testAddition" description="Addition: 7 + 3 should equal 10" finished-at="2026-07-03T23:37:13 IST" duration-ms="3325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddition -->
+        <test-method signature="testSubtraction()[pri:2, instance:com.qa.tests.CalculatorTest@2f62ea70]" started-at="2026-07-03T23:37:13 IST" name="testSubtraction" description="Subtraction: 10 - 4 should equal 6" finished-at="2026-07-03T23:37:17 IST" duration-ms="3915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSubtraction -->
+        <test-method signature="testMultiplication()[pri:3, instance:com.qa.tests.CalculatorTest@2f62ea70]" started-at="2026-07-03T23:37:17 IST" name="testMultiplication" description="Multiplication: 5 * 6 should equal 30" finished-at="2026-07-03T23:37:20 IST" duration-ms="3332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultiplication -->
+        <test-method signature="testDivision()[pri:4, instance:com.qa.tests.CalculatorTest@2f62ea70]" started-at="2026-07-03T23:37:20 IST" name="testDivision" description="Division: 20 / 4 should equal 5" finished-at="2026-07-03T23:37:24 IST" duration-ms="3832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDivision -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.CalculatorTest@2f62ea70]" started-at="2026-07-03T23:37:24 IST" name="tearDown" finished-at="2026-07-03T23:37:24 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.CalculatorTest -->
+    </test> <!-- Arithmetic Operations -->
+  </suite> <!-- Calculator Automation Suite -->
+</testng-results>
